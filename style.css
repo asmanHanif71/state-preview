@@ -65,7 +65,7 @@ img {
   border-top-right-radius: 0.5em;
 }
 .card_info {
-  outline: 2px solid var(--blue-950);
+  /* outline: 2px solid var(--blue-950); */
   width: 21.4em;
   height: fit-content;
   background-color: var(--blue-950);
@@ -138,7 +138,7 @@ h2 {
     border-bottom-left-radius: 0;
   }
   .card_info {
-    outline: 2px solid var(--blue-950);
+    /* outline: 2px solid var(--blue-950); */
     width: 30em;
     height: 296px;
     background-color: var(--blue-950);
@@ -193,3 +193,4 @@ h2 {
     flex-direction: row-reverse;
   }
 }
+
